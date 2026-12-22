@@ -25,3 +25,22 @@ input,select,textarea{min-width:0;background:#100e0e;border-color:#785342}input:
 .timeline p{border-radius:0 8px 8px 0}.criteria progress{height:12px}
 @media(max-width:600px){header{position:relative;padding:16px 20px;gap:12px}nav{width:100%;font-size:13px;gap:10px 16px}.hero{min-height:560px;background-position:60% center}.hero h1{font-size:clamp(65px,18vw,105px)}section{scroll-margin-top:16px}.gallery{gap:8px}.grid{grid-template-columns:1fr}.button{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Championship final visual pass */
+:root{--lava:#ff592b;--ember:#ffad65}
+body{background:radial-gradient(ellipse at 95% 35%,#38170f66,transparent 35%),radial-gradient(ellipse at 0% 75%,#35130d55,transparent 30%),#100e0e}
+header{padding-block:18px}.logo{letter-spacing:-.06em;font-weight:1000}
+.hero{min-height:clamp(580px,82svh,900px);background:linear-gradient(90deg,#100b09f7 0%,#100b09c9 32%,#100b0940 68%,#100b0920),url('assets/IMG_9738.webp') center/cover no-repeat}
+.hero h1{font-size:clamp(80px,13vw,190px);letter-spacing:-.065em;filter:drop-shadow(0 10px 12px #0009)}
+.hero h1,.hero h1 em{background:linear-gradient(155deg,#fff1ce 0%,#ffb26d 23%,#ff5a22 48%,#74271a 49%,#ff8b40 52%,#ffca91 70%,#d94a1e 100%);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:none}
+.hero h1 em{background-image:linear-gradient(155deg,#fff6e8,#b8a69a 45%,#6a5147 48%,#ff8b40 50%,#eee1d4 53%,#a28b7e)}
+.hero small{max-width:100%;font-size:clamp(11px,1.1vw,15px)}
+.hero .button{margin-top:8px}.button{border-radius:4px;letter-spacing:.015em}
+section:not(.hero){position:relative}section:not(.hero):before{content:"";position:absolute;top:0;left:5vw;width:60px;height:2px;background:linear-gradient(90deg,#ff632d,transparent)}
+h2{font-weight:850} .grid article{padding:clamp(18px,3vw,32px);background:linear-gradient(145deg,#322018,#171313 65%)}
+.judge{border-radius:6px}.judge>div{padding:24px}.judge h3{border-bottom:1px solid #ff632d55;padding-bottom:14px}
+.gallery a{border-radius:4px}.gallery img{object-fit:contain}
+nav a{padding:6px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}nav a:hover{border-color:var(--lava)}
+details[open] summary{color:var(--ember)}textarea{min-height:100px;resize:vertical}
+@media(max-width:600px){.hero{min-height:570px;background-position:60% center}.hero h1{font-size:clamp(64px,18vw,108px)}.hero p{max-width:100%}.judge>div{padding:18px}nav{justify-content:space-between}.gallery{grid-template-columns:1fr 1fr}.gallery a:first-child{grid-column:span 2}}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:lava-arrive .65s ease-out both}@keyframes lava-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
