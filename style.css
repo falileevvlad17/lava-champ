@@ -58,3 +58,14 @@ nav a{padding:6px 0;border-bottom:1px solid transparent;transition:color .2s,bor
 details[open] summary{color:var(--ember)}textarea{min-height:100px;resize:vertical}
 @media(max-width:600px){.hero{min-height:570px;background-position:60% center}.hero h1{font-size:clamp(64px,18vw,108px)}.judge>div{padding:18px}nav{justify-content:space-between}}
 @media(prefers-reduced-motion:no-preference){.hero h1{animation:lava-arrive .65s ease-out both}@keyframes lava-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Approved lava concept, vector adaptation */
+.hero h1{width:min(690px,90vw);aspect-ratio:760/390;background:url('assets/lava-logo.svg') left center/contain no-repeat!important;color:transparent!important;text-shadow:none!important;font-size:0!important;margin:22px 0;filter:drop-shadow(0 6px 14px #000b)}
+.hero h1 em{font-size:0!important;background:none!important;color:transparent!important}
+header{background:linear-gradient(115deg,#291b15,#100e0e 45%);border-bottom:1px solid #ff632d66}
+nav a:last-child{border:1px solid #ff632d;border-radius:6px;padding:8px 18px;color:#ffad65;box-shadow:inset 0 0 15px #ff632d20}
+.hero{background:linear-gradient(90deg,#0b0807f7 0%,#100b09b5 35%,#100b0910 85%),url('assets/IMG_9738.webp') center/cover no-repeat}
+.hero:after{background:linear-gradient(0deg,#100e0e,transparent 23%),radial-gradient(ellipse at 5% 90%,#ff4d0038,transparent 45%)}
+.hero .button{border:1px solid #ffae69;box-shadow:0 0 24px #ff51004d,inset 0 0 12px #ffd19a44}
+section:not(.hero){border-bottom-color:#613323}
+@media(max-width:600px){.hero h1{width:100%;margin:24px 0}.hero{background-position:60% center;min-height:530px}nav a:last-child{padding:5px 8px}}
